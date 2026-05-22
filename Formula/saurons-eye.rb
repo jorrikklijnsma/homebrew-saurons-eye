@@ -2,7 +2,7 @@ class SauronsEye < Formula
   desc "Git context exporter for LLMs — extract branch changes into LLM-ready prompts"
   homepage "https://github.com/jorrikklijnsma/saurons-eye"
   url "https://github.com/jorrikklijnsma/saurons-eye/archive/refs/tags/v2.0.0.tar.gz"
-  sha256 "c034a6afc24ac1c5d052736cd05b66e011bfb6bed979704e65a383ac8de7b0d3"
+  sha256 "13bcc02326c1e2bea355600c85067d240436ad1721296a60c506be2042d4fc07"
   license "MIT"
   head "https://github.com/jorrikklijnsma/saurons-eye.git", branch: "main"
 
